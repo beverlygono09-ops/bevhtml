@@ -1,0 +1,143 @@
+@font-face {
+    font-family: poppins;
+    src: url('../fonts/poppins/poppins');
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+
+
+
+
+    }
+
+h1{
+    color: royalblue;
+    margin: 100px;
+}
+li a{
+    color: black;
+    text-decoration: none;
+}
+ul{
+    margin: 90px;
+}
+.about h1{
+    color: pink;
+    background: url(../bevhtml/pictures/Business\ model.png);
+}
+.contact h1{
+    color: blue;
+}
+.service h1{
+    color: green;
+}
+img{
+    width: 200px;
+    height: 200px;
+}
+.about{
+    background: url(../bevhtml/pictures/Business\ model.png);
+    height: 100vh;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+}
+h1{
+    position:relative;
+    top: 20px;
+    left: 30px;
+
+}
+ h1{
+    display: inline-block;
+    width: 10px;
+    height:100px
+ }
+
+.container{
+    position:relative;
+    top: 50px; 
+    left: 50px;
+    width: 100px;
+    height:10vh
+    
+}
+.box1{
+    position:fixed;
+    top: 30%;
+    left: 30%px;
+    background-color: blue;
+    border: 5px solid;
+    width: 100px;
+    height: 100px;
+    font: size 22px;
+    text-align: center;
+    background-color: aquamarine;
+}
+
+.box2{
+    position: fixed;
+    top: 50%;
+    left:50%;
+    border:5px solid;
+    width: 250px;
+    height: 250px;
+    font: size 22px;
+    text-align: center;
+    background-color: blueviolet;
+    
+
+
+}
+
+ul{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap:20px;
+    text-decoration: none;
+    list-style: none;
+    justify-content:flex-end;
+;
+
+
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height:30vh; 
+    width: 100%;
+
+}
+a{
+    text-decoration: none;
+    color:aquamarine;
+    font-size:20px ;
+
+
+}
+
+.box p{
+    
+    boarder-bottom 2px; dotted  white
+    border: radius :20px; 
+    padding:left 10px
+    font-family:
+    
+
+}
+.button(
+    background-color:red;
+    padding: 10px;
+    boarder:2px;
+    font-size : small;
+
+
+)
+
+.button hover
